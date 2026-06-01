@@ -1,0 +1,26 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+nav ul li {
+  cursor: pointer;
+}
+
+.login-btn {
+  background: #d01c28;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+}
